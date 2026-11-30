@@ -1,0 +1,12 @@
+{
+  "name": "@tsengine/cairn",
+  "version": "0.0.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tsengine/player": "0.0.0",
+    "@tsengine/player-node": "0.0.0",
+    "@tsengine/runtime": "0.0.0"
+  }
+}

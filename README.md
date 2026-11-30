@@ -7,11 +7,12 @@ children are persistent instances, updated in place when state changes.
 
 It has a compiler, a runtime, and a native player that draws, plays sound and reads the keyboard, mouse and gamepads
 through raylib. The player runs under Node while you develop (with hot reload and rewind); a packaged game is one folder that
-runs on V8 or on a small Rust + QuickJS-ng host. Four games are built on it: [Kite](games/kite) (a precision platformer),
+runs on V8 or on a small Rust + QuickJS-ng host. Five games are built on it: [Kite](games/kite) (a precision platformer),
 [Hearth](games/hearth) (a tower defense), [Bramble](games/bramble) (a top-down adventure made from the template, outside
-the workspaces) and [Swarm](games/swarm) (a survivors-style game, the crowd test). The first three's art and sound effects are
+the workspaces), [Swarm](games/swarm) (a survivors-style game, the crowd test) and [Cairn](games/cairn) (a short climb whose
+pictures and sounds are all made by code). The first three's art and sound effects are
 Kenney's free CC0 packs ([kenney.nl](https://kenney.nl)), laid out by each game's `tools/make-assets.ts` from the files in its
-`tools/kenney/`; Swarm's are drawn in code. Linux is the supported platform for making games; `tse package --engine web` builds a
+`tools/kenney/`; Swarm's and Cairn's are drawn in code, and Cairn's sky is a shader. Linux is the supported platform for making games; `tse package --engine web` builds a
 game as a page any browser plays, phones included.
 
 Start with the [authoring guide](docs/index.html) (open it in a browser): [Getting started](docs/start.html) goes from an
@@ -107,6 +108,7 @@ games/        the games, each in its own folder
   kite/       a precision platformer: `npm run play:kite`, `npm run check:kite`
   hearth/     a tower defense: `npm run play:hearth`, `npm run check:hearth`
   swarm/      a survivors-style game with up to 2,000 enemies, the engine's crowd test: `npm run play:swarm`, `npm run check:swarm`
+  cairn/      a short climb with procedural art (painted by code, a shader for the sky, stepped lighting): `npm run play:cairn`, `npm run check:cairn`
   bramble/    a top-down adventure made from the template, outside the workspaces: checked from outside the repository by
               `npm run check:outside`
 ```

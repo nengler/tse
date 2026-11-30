@@ -8,16 +8,17 @@
     "games/demo",
     "games/kite",
     "games/hearth",
-    "games/swarm"
+    "games/swarm",
+    "games/cairn"
   ],
   "engines": {
     "node": ">=22.18"
   },
   "scripts": {
-    "generate": "npm run -s demo && npm run -s example && npm run -s kite && npm run -s hearth && npm run -s swarm",
+    "generate": "npm run -s demo && npm run -s example && npm run -s kite && npm run -s hearth && npm run -s swarm && npm run -s cairn",
     "pretest": "npm run -s generate",
     "pretypecheck": "npm run -s generate",
-    "test": "node --test \"packages/*/test/**/*.test.ts\" \"games/{demo,kite,hearth,swarm}/test/**/*.test.ts\"",
+    "test": "node --test \"packages/*/test/**/*.test.ts\" \"games/{demo,kite,hearth,swarm,cairn}/test/**/*.test.ts\"",
     "lint": "oxlint",
     "format": "oxfmt --write",
     "format:check": "oxfmt --check",
@@ -58,6 +59,12 @@
     "swarm:assets": "node games/swarm/tools/make-assets.ts",
     "play:swarm": "tse dev games/swarm",
     "check:swarm": "tse check games/swarm && tsc -p games/swarm/tsconfig.json",
+    "cairn": "node packages/compiler/src/cli.ts games/cairn/src games/cairn/generated --assets games/cairn/assets",
+    "cairn:assets": "node games/cairn/tools/make-assets.ts",
+    "cairn:pilot": "node games/cairn/tools/pilot.ts --write",
+    "play:cairn": "tse dev games/cairn",
+    "package:cairn": "tse package games/cairn",
+    "check:cairn": "tse check games/cairn && tsc -p games/cairn/tsconfig.json",
     "native:build:pack": "node tools/pack.ts --build",
     "bramble:install": "node tools/bramble-install.ts",
     "check:outside": "node tools/check-outside.ts",
