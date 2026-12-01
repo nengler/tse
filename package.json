@@ -65,7 +65,6 @@
     "play:cairn": "tse dev games/cairn",
     "package:cairn": "tse package games/cairn",
     "check:cairn": "tse check games/cairn && tsc -p games/cairn/tsconfig.json",
-    "native:build:pack": "node tools/pack.ts --build",
     "bramble:install": "node tools/bramble-install.ts",
     "check:outside": "node tools/check-outside.ts",
     "vscode:pack": "node tools/pack-vscode.ts"

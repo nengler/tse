@@ -451,11 +451,3 @@ function pushOut(m: Moving, box: SolidBox): void {
   m.px = m.x - vx;
   m.py = m.y - vy;
 }
-
-/** Do two balls, in world space, touch (within the tolerance)? */
-export function ballsTouch(ax: number, ay: number, ar: number, bx: number, by: number, br: number): boolean {
-  const dx = bx - ax;
-  const dy = by - ay;
-  const reach = ar + br + BALL_TOUCH_TOLERANCE;
-  return dx * dx + dy * dy <= reach * reach;
-}

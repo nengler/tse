@@ -3,9 +3,6 @@ export const TILE = 10;
 export const FIELD_COLS = 24;
 export const FIELD_ROWS = 18;
 
-/** The game runs in fixed steps of this many seconds (`<Game fixedStep={60}>`; 2× speed runs two of them a frame). */
-export const STEP = 1 / 60;
-
 export const START_GOLD = 120;
 export const START_LIVES = 20;
 /** HP of every enemy grows by this fraction per wave (0.15 in the first plan; the balance table asked for more): wave 1 is 1×, wave 10 is 2.8×. */
