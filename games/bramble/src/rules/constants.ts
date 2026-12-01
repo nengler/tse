@@ -1,8 +1,6 @@
 /**
  * Every number the rules use, in one place. A number marked "(guess)" has not been played yet; it is a first value to tune.
  */
-export const SCREEN_W = 320;
-export const SCREEN_H = 180;
 export const TILE = 16;
 
 /** The character's hitbox, in pixels, and where it sits in a tile when placed on one (centred). */
